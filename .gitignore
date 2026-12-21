@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+# notebook and batch-runner output, checkpoints (stored results live in results/)
+runs/
+checkpoints/
+*.pkl
+.venv-gcbfplus/
+.ipynb_checkpoints/

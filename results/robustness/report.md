@@ -1,0 +1,32 @@
+## Summary (collisions / E-events / reached / timed out)
+
+- `FROZEN-F5-Tu2` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-F5-Tu2` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 99, timed out 1, clean True
+- `FROZEN-F5-Tu2` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-Tu2` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-F5-Tu2` pooled: 332 episodes, 1256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1255, timed out 1, clean True
+- `FROZEN-F5-Tu4` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-F5-Tu4` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 98, timed out 2, clean True
+- `FROZEN-F5-Tu4` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-Tu4` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-F5-Tu4` pooled: 332 episodes, 1256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1254, timed out 2, clean True
+- `FROZEN-F5-Tu4-e0.01` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-F5-Tu4-e0.01` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-Tu4-e0.01` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-Tu4-e0.01` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-F5-Tu4-e0.01` pooled: 332 episodes, 1256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1256, timed out 0, clean True
+- `FROZEN-F5-e0.005` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-F5-e0.005` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 97, timed out 3, clean True
+- `FROZEN-F5-e0.005` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-e0.005` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-F5-e0.005` pooled: 332 episodes, 1256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1253, timed out 3, clean True
+- `FROZEN-F5-e0.01` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-F5-e0.01` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 96, timed out 4, clean True
+- `FROZEN-F5-e0.01` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-e0.01` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-F5-e0.01` pooled: 332 episodes, 1256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1252, timed out 4, clean True
+- `FROZEN-F5-e0.02` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-F5-e0.02` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 99, timed out 1, clean True
+- `FROZEN-F5-e0.02` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-F5-e0.02` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-F5-e0.02` pooled: 332 episodes, 1256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1255, timed out 1, clean True

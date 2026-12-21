@@ -1,0 +1,35 @@
+# Pinned environment that runs GCBF+ (MIT-REALM/gcbfplus) and its pretrained models on CPU.
+# Tested with Python 3.11. Current (unpinned) JAX breaks tensorflow-probability
+# ("jax.interpreters.xla has no attribute pytype_aval_mappings"), which is a likely cause of
+# earlier failures. Create with:
+#   python3.11 -m venv .venv-gcbfplus && .venv-gcbfplus/bin/pip install -r requirements-gcbfplus.txt
+# then clone https://github.com/MIT-REALM/gcbfplus and run its test.py from the repo root, e.g.
+#   python test.py --path pretrained/LinearDrone/gcbf+ --epi 32 --area-size 2 -n 8 --obs 8 --cpu --no-video
+jax[cpu]==0.4.23
+jaxlib==0.4.23
+flax==0.7.5
+tensorflow-probability==0.23.0
+optax==0.1.7
+orbax-checkpoint==0.4.8
+chex==0.1.85
+equinox==0.11.2
+jraph==0.0.6.dev0
+numpy==1.26.4
+scipy==1.11.4
+jaxtyping==0.2.25
+ml_dtypes==0.3.2
+control==0.9.4
+einops
+matplotlib
+tqdm
+pyyaml
+loguru
+attrs
+rich
+ipdb
+colour
+seaborn
+opencv-python-headless
+wandb
+pytest
+jaxproxqp @ git+https://github.com/oswinso/jaxproxqp.git

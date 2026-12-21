@@ -1,0 +1,6 @@
+config,family,drones,reached,collisions,timed_out,e_events,mean_time_to_goal,min_clear_obs_m,brake_frac,qp_infeasible
+FROZEN,F1,800,800,0,0,0,93.07,0.03935,2.93e-05,0
+FROZEN,F2,100,99,0,1,0,122.8,0.02543,0.007539,188
+FROZEN,F3,100,100,0,0,0,200.5,0.05031,0,0
+FROZEN,F4,400,308,0,92,0,182.5,0.04121,0.0001109,4
+FROZEN,G,256,256,0,0,0,101.5,0.03797,6.104e-05,0

@@ -1,0 +1,54 @@
+{
+ "FROZEN": {
+  "families": {
+   "Gscale64": {
+    "episodes": 20,
+    "drones": 1280,
+    "collided_agent": 0,
+    "collided_obs": 0,
+    "e_events": 0,
+    "pair_e_events": 0,
+    "reached_safely": 1280,
+    "timed_out": 0,
+    "mean_time_to_goal_steps": 195.053125,
+    "grad_h_over_L": 0.5583790289390681,
+    "grad_h_violations": 0,
+    "subgoal_fallbacks": 0,
+    "subgoal_plans": 81921,
+    "recovery_steps": 51,
+    "brake_steps": 76,
+    "drone_steps": 655360,
+    "qp_infeasible": 52,
+    "pair_gap_steps": 2,
+    "min_clear_agent": 0.02932094622547443,
+    "min_clear_obs": 0.03294045163813046,
+    "ms_per_drone_step": 234.01349863791052,
+    "clean": true
+   }
+  },
+  "pooled": {
+   "episodes": 20,
+   "drones": 1280,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "e_events": 0,
+   "pair_e_events": 0,
+   "reached_safely": 1280,
+   "timed_out": 0,
+   "mean_time_to_goal_steps": 195.053125,
+   "grad_h_over_L": 0.5583790289390681,
+   "grad_h_violations": 0,
+   "subgoal_fallbacks": 0,
+   "subgoal_plans": 81921,
+   "recovery_steps": 51,
+   "brake_steps": 76,
+   "drone_steps": 655360,
+   "qp_infeasible": 52,
+   "pair_gap_steps": 2,
+   "min_clear_agent": 0.02932094622547443,
+   "min_clear_obs": 0.03294045163813046,
+   "ms_per_drone_step": 234.01349863791052,
+   "clean": true
+  }
+ }
+}

@@ -1,0 +1,32 @@
+## Summary (collisions / E-events / reached / timed out)
+
+- `FROZEN-beta0` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-beta0` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 98, timed out 2, clean True
+- `FROZEN-beta0` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 99, timed out 1, clean True
+- `FROZEN-beta0` F4: 100 episodes, 400 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 313, timed out 87, clean True
+- `FROZEN-beta0` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-beta0` pooled: 432 episodes, 1656 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1566, timed out 90, clean True
+- `FROZEN-nocommit` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-nocommit` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 98, timed out 2, clean True
+- `FROZEN-nocommit` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-nocommit` F4: 100 episodes, 400 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 308, timed out 92, clean True
+- `FROZEN-nocommit` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-nocommit` pooled: 432 episodes, 1656 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1562, timed out 94, clean True
+- `FROZEN-noown` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-noown` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 66, timed out 34, clean True
+- `FROZEN-noown` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 93, timed out 7, clean True
+- `FROZEN-noown` F4: 100 episodes, 400 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 296, timed out 104, clean True
+- `FROZEN-noown` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 254, timed out 2, clean True
+- `FROZEN-noown` pooled: 432 episodes, 1656 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1509, timed out 147, clean True
+- `FROZEN-noshare` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 800, timed out 0, clean True
+- `FROZEN-noshare` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 99, timed out 1, clean True
+- `FROZEN-noshare` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 100, timed out 0, clean True
+- `FROZEN-noshare` F4: 100 episodes, 400 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 296, timed out 104, clean True
+- `FROZEN-noshare` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 256, timed out 0, clean True
+- `FROZEN-noshare` pooled: 432 episodes, 1656 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1551, timed out 105, clean True
+- `FROZEN-nosub` F1: 100 episodes, 800 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 792, timed out 8, clean True
+- `FROZEN-nosub` F2: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 5, timed out 95, clean True
+- `FROZEN-nosub` F3: 100 episodes, 100 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1, timed out 99, clean True
+- `FROZEN-nosub` F4: 100 episodes, 400 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 103, timed out 297, clean True
+- `FROZEN-nosub` G: 32 episodes, 256 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 244, timed out 12, clean True
+- `FROZEN-nosub` pooled: 432 episodes, 1656 drones, collided 0 agent / 0 obstacle, E-events 0 (pair 0), reached 1145, timed out 511, clean True

@@ -1,0 +1,6621 @@
+{
+ "set": "Gsmall",
+ "method": "GCBF+ pretrained",
+ "model": "pretrained/LinearDrone/gcbf+ step 1000",
+ "scenes": "data/gcbf_sets/Gsmall.npz",
+ "num_agents": 8,
+ "num_obs": 32,
+ "area_size": 2.0,
+ "max_step": 256,
+ "prng_key": 5102,
+ "episodes": 64,
+ "agents": 512,
+ "collided_agents": 13,
+ "collided_with_agent": 0,
+ "collided_with_obstacle": 13,
+ "finished_agents": 512,
+ "reached_safely": 499,
+ "timed_out_agents": 0,
+ "episodes_with_collision": 11,
+ "safe_rate": 0.974609375,
+ "finish_rate": 1.0,
+ "success_rate": 0.974609375,
+ "mean_time_to_goal_steps": 104.375,
+ "mean_time_to_goal_steps_safe": 103.86573146292585,
+ "wall_s": 213.8,
+ "conventions": "agents continue after collision; flags 'ever' over steps 0..T; time_to_goal = first step with |p-goal| < 2r (-1 if never); timed_out = not finished and not collided",
+ "episodes_detail": [
+  {
+   "episode": 0,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    90,
+    107,
+    134,
+    77,
+    108,
+    103,
+    140,
+    147
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     90,
+     107,
+     134,
+     77,
+     108,
+     103,
+     140,
+     147
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.0806099995970726,
+     0.643060028553009,
+     0.0806099995970726,
+     0.37018999457359314,
+     0.32517001032829285,
+     0.36107000708580017,
+     0.09099999815225601,
+     0.09099999815225601
+    ],
+    "min_clear_obs": [
+     0.0876300036907196,
+     0.1253100037574768,
+     0.17260999977588654,
+     0.5129899978637695,
+     0.17143000662326813,
+     0.021299999207258224,
+     0.04064999893307686,
+     0.06809999793767929
+    ]
+   },
+   "wall_s": 36.21
+  },
+  {
+   "episode": 1,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    175,
+    145,
+    91,
+    53,
+    125,
+    76,
+    157,
+    33
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     175,
+     145,
+     91,
+     53,
+     125,
+     76,
+     157,
+     33
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.15896999835968018,
+     0.09943000227212906,
+     0.16620999574661255,
+     0.29197999835014343,
+     0.16620999574661255,
+     0.6424099802970886,
+     0.09943000227212906,
+     0.6424099802970886
+    ],
+    "min_clear_obs": [
+     0.055720001459121704,
+     0.12414000183343887,
+     0.1685899943113327,
+     0.07334999740123749,
+     0.056529998779296875,
+     0.22960999608039856,
+     0.07081999629735947,
+     0.3312399983406067
+    ]
+   },
+   "wall_s": 1.29
+  },
+  {
+   "episode": 2,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    92,
+    124,
+    133,
+    74,
+    96,
+    120,
+    77,
+    75
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     92,
+     124,
+     133,
+     74,
+     96,
+     120,
+     77,
+     75
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.8358100056648254,
+     0.25575000047683716,
+     0.3903700113296509,
+     0.25575000047683716,
+     0.3981800079345703,
+     0.1481200009584427,
+     0.4478299915790558,
+     0.1481200009584427
+    ],
+    "min_clear_obs": [
+     0.15925000607967377,
+     0.02474999986588955,
+     0.14729000627994537,
+     0.10657999664545059,
+     0.16113999485969543,
+     0.2276500016450882,
+     0.19008000195026398,
+     0.259799987077713
+    ]
+   },
+   "wall_s": 2.84
+  },
+  {
+   "episode": 3,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    60,
+    94,
+    110,
+    152,
+    125,
+    52,
+    119,
+    81
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     60,
+     94,
+     110,
+     152,
+     125,
+     52,
+     119,
+     81
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.7193499803543091,
+     0.43296998739242554,
+     0.22187000513076782,
+     0.1258700042963028,
+     0.1258700042963028,
+     0.4710800051689148,
+     0.389710009098053,
+     0.43296998739242554
+    ],
+    "min_clear_obs": [
+     0.13436000049114227,
+     0.27847999334335327,
+     0.17674000561237335,
+     0.06285999715328217,
+     0.2860099971294403,
+     0.004730000160634518,
+     0.26930999755859375,
+     0.15542000532150269
+    ]
+   },
+   "wall_s": 3.05
+  },
+  {
+   "episode": 4,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    131,
+    130,
+    114,
+    104,
+    76,
+    73,
+    109,
+    52
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     131,
+     130,
+     114,
+     104,
+     76,
+     73,
+     109,
+     52
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3510099947452545,
+     0.3510099947452545,
+     0.35280001163482666,
+     0.23497000336647034,
+     0.36886999011039734,
+     0.21111999452114105,
+     0.21111999452114105,
+     0.523419976234436
+    ],
+    "min_clear_obs": [
+     0.07264000177383423,
+     0.03311999887228012,
+     0.15684999525547028,
+     0.00774999987334013,
+     0.29140999913215637,
+     0.030579999089241028,
+     0.16972999274730682,
+     0.22417999804019928
+    ]
+   },
+   "wall_s": 3.14
+  },
+  {
+   "episode": 5,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    134,
+    129,
+    167,
+    111,
+    80,
+    180,
+    125,
+    150
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     134,
+     129,
+     167,
+     111,
+     80,
+     180,
+     125,
+     150
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.21254000067710876,
+     0.23693999648094177,
+     0.16359999775886536,
+     0.12883999943733215,
+     0.3847599923610687,
+     0.12883999943733215,
+     0.34132999181747437,
+     0.20954999327659607
+    ],
+    "min_clear_obs": [
+     0.11430999636650085,
+     0.1703300029039383,
+     0.01583999954164028,
+     0.1454399973154068,
+     0.2697199881076813,
+     0.02785000018775463,
+     0.178849995136261,
+     0.08026000112295151
+    ]
+   },
+   "wall_s": 3.89
+  },
+  {
+   "episode": 6,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    112,
+    164,
+    118,
+    75,
+    107,
+    91,
+    142,
+    137
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     112,
+     164,
+     118,
+     75,
+     107,
+     91,
+     142,
+     137
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.5397300124168396,
+     0.30441999435424805,
+     0.2838999927043915,
+     0.39353999495506287,
+     0.39353999495506287,
+     0.2838999927043915,
+     0.6667699813842773,
+     0.30441999435424805
+    ],
+    "min_clear_obs": [
+     0.24948999285697937,
+     0.061330001801252365,
+     0.2991800010204315,
+     0.26030001044273376,
+     0.3302899897098541,
+     0.1297300010919571,
+     0.0797400027513504,
+     0.049389999359846115
+    ]
+   },
+   "wall_s": 2.66
+  },
+  {
+   "episode": 7,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    48,
+    99,
+    56,
+    91,
+    153,
+    107,
+    87,
+    125
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     48,
+     99,
+     56,
+     91,
+     153,
+     107,
+     87,
+     125
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.2372100055217743,
+     0.17505000531673431,
+     0.2235500067472458,
+     0.18871000409126282,
+     0.2394299954175949,
+     0.2372100055217743,
+     0.17505000531673431,
+     0.18871000409126282
+    ],
+    "min_clear_obs": [
+     0.20287999510765076,
+     0.24386000633239746,
+     0.12936000525951385,
+     0.15705999732017517,
+     0.21905000507831573,
+     0.06966999918222427,
+     0.38488999009132385,
+     0.20284000039100647
+    ]
+   },
+   "wall_s": 3.0
+  },
+  {
+   "episode": 8,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    208,
+    160,
+    121,
+    111,
+    132,
+    56,
+    50,
+    159
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     208,
+     160,
+     121,
+     111,
+     132,
+     56,
+     50,
+     159
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.059050001204013824,
+     0.4367299973964691,
+     0.23428000509738922,
+     0.12263000011444092,
+     0.059050001204013824,
+     0.12263000011444092,
+     0.23428000509738922,
+     0.4367299973964691
+    ],
+    "min_clear_obs": [
+     0.028049999848008156,
+     0.08410999923944473,
+     0.08055999875068665,
+     0.15191000699996948,
+     0.1164499968290329,
+     0.061420001089572906,
+     0.16189999878406525,
+     0.1522500067949295
+    ]
+   },
+   "wall_s": 2.81
+  },
+  {
+   "episode": 9,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    128,
+    78,
+    42,
+    62,
+    23,
+    158,
+    146,
+    140
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     128,
+     78,
+     42,
+     62,
+     23,
+     158,
+     146,
+     140
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.4117799997329712,
+     0.4117799997329712,
+     0.23060999810695648,
+     0.0668099969625473,
+     0.5672799944877625,
+     0.36247000098228455,
+     0.23060999810695648,
+     0.0668099969625473
+    ],
+    "min_clear_obs": [
+     0.1088000014424324,
+     0.17440000176429749,
+     0.14300000667572021,
+     0.05293000116944313,
+     0.17889000475406647,
+     0.03926999866962433,
+     0.03844999894499779,
+     0.015370000153779984
+    ]
+   },
+   "wall_s": 2.71
+  },
+  {
+   "episode": 10,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    34,
+    79,
+    89,
+    181,
+    103,
+    43,
+    38,
+    140
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     34,
+     79,
+     89,
+     181,
+     103,
+     43,
+     38,
+     140
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.1861400008201599,
+     0.39601999521255493,
+     0.282039999961853,
+     0.05516999959945679,
+     0.15600000321865082,
+     0.282039999961853,
+     0.1861400008201599,
+     0.05516999959945679
+    ],
+    "min_clear_obs": [
+     0.22023999691009521,
+     0.10384000092744827,
+     0.056759998202323914,
+     0.10311999917030334,
+     0.1710599958896637,
+     0.2814199924468994,
+     0.19952000677585602,
+     0.14410999417304993
+    ]
+   },
+   "wall_s": 3.95
+  },
+  {
+   "episode": 11,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    99,
+    124,
+    125,
+    73,
+    119,
+    125,
+    158,
+    42
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     99,
+     124,
+     125,
+     73,
+     119,
+     125,
+     158,
+     42
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.15559999644756317,
+     0.16075000166893005,
+     0.29771000146865845,
+     0.16198000311851501,
+     0.1480800062417984,
+     0.16956999897956848,
+     0.15559999644756317,
+     0.1480800062417984
+    ],
+    "min_clear_obs": [
+     0.043779999017715454,
+     0.08866000175476074,
+     0.31286999583244324,
+     0.2842699885368347,
+     0.03595000132918358,
+     0.1765100061893463,
+     0.1662299931049347,
+     0.23707999289035797
+    ]
+   },
+   "wall_s": 3.17
+  },
+  {
+   "episode": 12,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    120,
+    129,
+    130,
+    84,
+    121,
+    135,
+    83,
+    182
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     120,
+     129,
+     130,
+     84,
+     121,
+     135,
+     83,
+     182
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3175399899482727,
+     0.21278999745845795,
+     0.09999000281095505,
+     0.4111799895763397,
+     0.3540300130844116,
+     0.09999000281095505,
+     0.28485000133514404,
+     0.32875001430511475
+    ],
+    "min_clear_obs": [
+     0.16388000547885895,
+     0.17121000587940216,
+     0.04763000085949898,
+     0.01891000010073185,
+     0.13118000328540802,
+     0.06154000014066696,
+     0.40424999594688416,
+     0.005030000116676092
+    ]
+   },
+   "wall_s": 2.6
+  },
+  {
+   "episode": 13,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    98,
+    120,
+    89,
+    102,
+    114,
+    76,
+    44,
+    208
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     98,
+     120,
+     89,
+     102,
+     114,
+     76,
+     44,
+     208
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.38249000906944275,
+     0.2728999853134155,
+     0.18897999823093414,
+     0.08910000324249268,
+     0.20052999258041382,
+     0.11999999731779099,
+     0.08910000324249268,
+     0.11999999731779099
+    ],
+    "min_clear_obs": [
+     0.048980001360177994,
+     0.1867399960756302,
+     0.10118000209331512,
+     0.30118998885154724,
+     0.3462899923324585,
+     0.31665000319480896,
+     0.27625998854637146,
+     0.06874000281095505
+    ]
+   },
+   "wall_s": 1.26
+  },
+  {
+   "episode": 14,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    107,
+    34,
+    31,
+    154,
+    66,
+    91,
+    98,
+    76
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     107,
+     34,
+     31,
+     154,
+     66,
+     91,
+     98,
+     76
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.4147000014781952,
+     0.23118999600410461,
+     0.22070999443531036,
+     0.23118999600410461,
+     0.5387099981307983,
+     0.4147000014781952,
+     0.22070999443531036,
+     0.2959100008010864
+    ],
+    "min_clear_obs": [
+     0.0538100004196167,
+     0.677839994430542,
+     0.34946998953819275,
+     0.3393000066280365,
+     0.14740000665187836,
+     0.2630699872970581,
+     0.08955000340938568,
+     0.3116300106048584
+    ]
+   },
+   "wall_s": 1.74
+  },
+  {
+   "episode": 15,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 2,
+   "collided": 2,
+   "finished": 8,
+   "reached_safely": 6,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    98,
+    83,
+    112,
+    148,
+    121,
+    134,
+    64,
+    75
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     47,
+     -1,
+     52,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     98,
+     83,
+     112,
+     148,
+     121,
+     134,
+     64,
+     75
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.21651999652385712,
+     0.2865700125694275,
+     0.2865700125694275,
+     0.12325000017881393,
+     0.13459999859333038,
+     0.12596000730991364,
+     0.31262001395225525,
+     0.12325000017881393
+    ],
+    "min_clear_obs": [
+     0.13956999778747559,
+     0.1903200000524521,
+     0.2492399960756302,
+     -0.02012999914586544,
+     0.17024999856948853,
+     -0.004889999981969595,
+     0.2180500030517578,
+     0.23025000095367432
+    ]
+   },
+   "wall_s": 1.69
+  },
+  {
+   "episode": 16,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    90,
+    73,
+    132,
+    105,
+    138,
+    105,
+    119,
+    90
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     90,
+     73,
+     132,
+     105,
+     138,
+     105,
+     119,
+     90
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.19866999983787537,
+     0.3720700144767761,
+     0.40417999029159546,
+     0.2145799994468689,
+     0.19866999983787537,
+     0.28933998942375183,
+     0.4962500035762787,
+     0.3606700003147125
+    ],
+    "min_clear_obs": [
+     0.10486999899148941,
+     0.5083799958229065,
+     0.1459999978542328,
+     0.08285000175237656,
+     0.09326999634504318,
+     0.3332599997520447,
+     0.1755100041627884,
+     0.14507000148296356
+    ]
+   },
+   "wall_s": 1.18
+  },
+  {
+   "episode": 17,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    76,
+    40,
+    77,
+    88,
+    95,
+    98,
+    56,
+    20
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     76,
+     40,
+     77,
+     88,
+     95,
+     98,
+     56,
+     20
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3158099949359894,
+     0.1340399980545044,
+     0.1340399980545044,
+     0.28804999589920044,
+     0.8336300253868103,
+     0.3158099949359894,
+     0.17813000082969666,
+     0.17813000082969666
+    ],
+    "min_clear_obs": [
+     0.017009999603033066,
+     0.2844899892807007,
+     0.1738400012254715,
+     0.03508000075817108,
+     0.15098999440670013,
+     0.21025000512599945,
+     0.2610900104045868,
+     0.26377999782562256
+    ]
+   },
+   "wall_s": 1.35
+  },
+  {
+   "episode": 18,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    80,
+    70,
+    54,
+    94,
+    142,
+    90,
+    86,
+    90
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     80,
+     70,
+     54,
+     94,
+     142,
+     90,
+     86,
+     90
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3114199936389923,
+     0.09218999743461609,
+     0.20600000023841858,
+     0.2718600034713745,
+     0.15949000418186188,
+     0.20600000023841858,
+     0.09218999743461609,
+     0.3412500023841858
+    ],
+    "min_clear_obs": [
+     0.23069000244140625,
+     0.002259999979287386,
+     0.26076000928878784,
+     0.15187999606132507,
+     0.21803000569343567,
+     0.1277099996805191,
+     0.23047000169754028,
+     0.24591000378131866
+    ]
+   },
+   "wall_s": 1.29
+  },
+  {
+   "episode": 19,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    145,
+    90,
+    56,
+    109,
+    137,
+    84,
+    115,
+    148
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     145,
+     90,
+     56,
+     109,
+     137,
+     84,
+     115,
+     148
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.062369998544454575,
+     0.27897000312805176,
+     0.19359999895095825,
+     0.16086000204086304,
+     0.062369998544454575,
+     0.16086000204086304,
+     0.10206999629735947,
+     0.10206999629735947
+    ],
+    "min_clear_obs": [
+     0.1114099994301796,
+     0.0015800000401213765,
+     0.1857600063085556,
+     0.10373000055551529,
+     0.1944900006055832,
+     0.3050200045108795,
+     0.19232000410556793,
+     0.1583700031042099
+    ]
+   },
+   "wall_s": 1.24
+  },
+  {
+   "episode": 20,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    61,
+    117,
+    152,
+    126,
+    98,
+    54,
+    139,
+    87
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     61,
+     117,
+     152,
+     126,
+     98,
+     54,
+     139,
+     87
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3140200078487396,
+     0.09864000231027603,
+     0.21448999643325806,
+     0.12484999746084213,
+     0.09864000231027603,
+     0.808650016784668,
+     0.12484999746084213,
+     0.12907999753952026
+    ],
+    "min_clear_obs": [
+     0.13798999786376953,
+     0.08833999931812286,
+     0.13853000104427338,
+     0.22005000710487366,
+     0.07808999717235565,
+     0.24597999453544617,
+     0.0175199992954731,
+     0.5649899840354919
+    ]
+   },
+   "wall_s": 1.58
+  },
+  {
+   "episode": 21,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 2,
+   "collided": 2,
+   "finished": 8,
+   "reached_safely": 6,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    133,
+    100,
+    169,
+    166,
+    123,
+    80,
+    188,
+    132
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "first_collision": [
+     -1,
+     63,
+     -1,
+     -1,
+     -1,
+     -1,
+     113,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     133,
+     100,
+     169,
+     166,
+     123,
+     80,
+     188,
+     132
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.11601000279188156,
+     0.19968999922275543,
+     0.12962999939918518,
+     0.46022000908851624,
+     0.1022299975156784,
+     0.11601000279188156,
+     0.1022299975156784,
+     0.12962999939918518
+    ],
+    "min_clear_obs": [
+     0.01988000050187111,
+     -0.03824999928474426,
+     0.059209998697042465,
+     0.024720000103116035,
+     0.09443999826908112,
+     0.3132300078868866,
+     -0.019190000370144844,
+     0.07800000160932541
+    ]
+   },
+   "wall_s": 2.02
+  },
+  {
+   "episode": 22,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    168,
+    144,
+    140,
+    144,
+    125,
+    80,
+    109,
+    132
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     168,
+     144,
+     140,
+     144,
+     125,
+     80,
+     109,
+     132
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.22078000009059906,
+     0.12703000009059906,
+     0.09856999665498734,
+     0.2003600001335144,
+     0.05803000181913376,
+     0.16495999693870544,
+     0.34310999512672424,
+     0.05803000181913376
+    ],
+    "min_clear_obs": [
+     0.09373000264167786,
+     0.17854000627994537,
+     0.1325100064277649,
+     0.15189999341964722,
+     0.12250000238418579,
+     0.18758000433444977,
+     0.15508000552654266,
+     0.16429999470710754
+    ]
+   },
+   "wall_s": 3.43
+  },
+  {
+   "episode": 23,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    46,
+    97,
+    118,
+    117,
+    139,
+    99,
+    62,
+    132
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     46,
+     97,
+     118,
+     117,
+     139,
+     99,
+     62,
+     132
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.10681000351905823,
+     0.10681000351905823,
+     0.49886998534202576,
+     0.4015200138092041,
+     0.48420000076293945,
+     0.27160999178886414,
+     0.17632000148296356,
+     0.17632000148296356
+    ],
+    "min_clear_obs": [
+     0.2829200029373169,
+     0.1503800004720688,
+     0.14876000583171844,
+     0.15189999341964722,
+     0.13866999745368958,
+     0.11791999638080597,
+     0.3470799922943115,
+     0.18015000224113464
+    ]
+   },
+   "wall_s": 3.47
+  },
+  {
+   "episode": 24,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    63,
+    96,
+    51,
+    124,
+    128,
+    138,
+    111,
+    25
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     63,
+     96,
+     51,
+     124,
+     128,
+     138,
+     111,
+     25
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.546209990978241,
+     0.6916800141334534,
+     0.18035000562667847,
+     0.5469800233840942,
+     0.5113300085067749,
+     0.5113300085067749,
+     0.16599999368190765,
+     0.16599999368190765
+    ],
+    "min_clear_obs": [
+     0.06707999855279922,
+     0.43077999353408813,
+     0.2688399851322174,
+     0.06015999987721443,
+     0.17613999545574188,
+     0.12393999844789505,
+     0.16430999338626862,
+     0.209539994597435
+    ]
+   },
+   "wall_s": 3.82
+  },
+  {
+   "episode": 25,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    117,
+    147,
+    132,
+    92,
+    80,
+    114,
+    110,
+    122
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     117,
+     147,
+     132,
+     92,
+     80,
+     114,
+     110,
+     122
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.16731999814510345,
+     0.14090000092983246,
+     0.16731999814510345,
+     0.1736699938774109,
+     0.34617000818252563,
+     0.3397800028324127,
+     0.14090000092983246,
+     0.2684600055217743
+    ],
+    "min_clear_obs": [
+     0.09371999651193619,
+     0.00646999990567565,
+     0.12860000133514404,
+     0.26903998851776123,
+     0.15500999987125397,
+     0.21964000165462494,
+     0.1120000034570694,
+     0.07395000010728836
+    ]
+   },
+   "wall_s": 5.28
+  },
+  {
+   "episode": 26,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    135,
+    120,
+    94,
+    98,
+    89,
+    132,
+    108,
+    149
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     135,
+     120,
+     94,
+     98,
+     89,
+     132,
+     108,
+     149
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.20991000533103943,
+     0.11874999850988388,
+     0.1765100061893463,
+     0.11413999646902084,
+     0.20991000533103943,
+     0.11413999646902084,
+     0.2832599878311157,
+     0.11874999850988388
+    ],
+    "min_clear_obs": [
+     0.09057000279426575,
+     0.21541999280452728,
+     0.011920000426471233,
+     0.14484000205993652,
+     0.20573000609874725,
+     0.10068000108003616,
+     0.2214300036430359,
+     0.035590000450611115
+    ]
+   },
+   "wall_s": 4.72
+  },
+  {
+   "episode": 27,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    76,
+    86,
+    110,
+    149,
+    163,
+    165,
+    111,
+    78
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     76,
+     86,
+     110,
+     149,
+     163,
+     165,
+     111,
+     78
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.11066000163555145,
+     0.11066000163555145,
+     0.09516999870538712,
+     0.11078000068664551,
+     0.16891999542713165,
+     0.09516999870538712,
+     0.15605999529361725,
+     0.7330499887466431
+    ],
+    "min_clear_obs": [
+     0.21157999336719513,
+     0.2739900052547455,
+     0.12196999788284302,
+     0.1792300045490265,
+     0.02401999942958355,
+     0.03531999886035919,
+     0.1979600042104721,
+     0.19446000456809998
+    ]
+   },
+   "wall_s": 3.22
+  },
+  {
+   "episode": 28,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    26,
+    55,
+    68,
+    59,
+    104,
+    126,
+    132,
+    87
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     26,
+     55,
+     68,
+     59,
+     104,
+     126,
+     132,
+     87
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.29357999563217163,
+     0.4387100040912628,
+     0.29357999563217163,
+     0.44694000482559204,
+     0.5613800287246704,
+     0.12650999426841736,
+     0.12650999426841736,
+     0.3552800118923187
+    ],
+    "min_clear_obs": [
+     0.5719199776649475,
+     0.2093999981880188,
+     0.3921299874782562,
+     0.19478000700473785,
+     0.16753000020980835,
+     0.05486999824643135,
+     0.02920999936759472,
+     0.18007999658584595
+    ]
+   },
+   "wall_s": 3.52
+  },
+  {
+   "episode": 29,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    128,
+    135,
+    189,
+    106,
+    37,
+    160,
+    104,
+    94
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     128,
+     135,
+     189,
+     106,
+     37,
+     160,
+     104,
+     94
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.07337000221014023,
+     0.06701000034809113,
+     0.08711999654769897,
+     0.11720000207424164,
+     0.23025000095367432,
+     0.07337000221014023,
+     0.06701000034809113,
+     0.5376799702644348
+    ],
+    "min_clear_obs": [
+     0.1139800027012825,
+     0.21759000420570374,
+     0.1730400025844574,
+     0.1179800033569336,
+     0.3232400119304657,
+     0.10694999992847443,
+     0.12244000285863876,
+     0.21634000539779663
+    ]
+   },
+   "wall_s": 3.76
+  },
+  {
+   "episode": 30,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    116,
+    227,
+    154,
+    155,
+    190,
+    91,
+    146,
+    184
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     116,
+     227,
+     154,
+     155,
+     190,
+     91,
+     146,
+     184
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.17878000438213348,
+     0.05290000140666962,
+     0.09769000113010406,
+     0.06160999834537506,
+     0.09765999764204025,
+     0.1903800070285797,
+     0.09765999764204025,
+     0.05290000140666962
+    ],
+    "min_clear_obs": [
+     0.208639994263649,
+     0.1519699990749359,
+     0.12933999300003052,
+     0.10023000091314316,
+     0.15485000610351562,
+     0.25036999583244324,
+     0.18943999707698822,
+     0.2537600100040436
+    ]
+   },
+   "wall_s": 3.18
+  },
+  {
+   "episode": 31,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    105,
+    23,
+    136,
+    105,
+    135,
+    74,
+    100,
+    128
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     105,
+     23,
+     136,
+     105,
+     135,
+     74,
+     100,
+     128
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.15264999866485596,
+     0.1720999926328659,
+     0.15264999866485596,
+     0.21704000234603882,
+     0.15259000658988953,
+     0.2665500044822693,
+     0.15259000658988953,
+     0.2933399975299835
+    ],
+    "min_clear_obs": [
+     0.2304600030183792,
+     0.320609986782074,
+     0.11919999867677689,
+     0.0888499990105629,
+     0.27487999200820923,
+     0.0032599999103695154,
+     0.06508000195026398,
+     0.15800000727176666
+    ]
+   },
+   "wall_s": 3.42
+  },
+  {
+   "episode": 32,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    90,
+    102,
+    121,
+    163,
+    140,
+    62,
+    76,
+    89
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     90,
+     102,
+     121,
+     163,
+     140,
+     62,
+     76,
+     89
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.20812000334262848,
+     0.3446600139141083,
+     0.2496500015258789,
+     0.20812000334262848,
+     0.2159000039100647,
+     0.2159000039100647,
+     0.33107998967170715,
+     0.2496500015258789
+    ],
+    "min_clear_obs": [
+     0.15428000688552856,
+     0.16745999455451965,
+     0.06693000346422195,
+     0.29660001397132874,
+     0.18094000220298767,
+     0.15163999795913696,
+     0.2924799919128418,
+     0.14100000262260437
+    ]
+   },
+   "wall_s": 2.85
+  },
+  {
+   "episode": 33,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    155,
+    135,
+    70,
+    113,
+    145,
+    69,
+    123,
+    50
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     155,
+     135,
+     70,
+     113,
+     145,
+     69,
+     123,
+     50
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.11330000311136246,
+     0.7392600178718567,
+     0.4176200032234192,
+     0.10572999715805054,
+     0.10572999715805054,
+     0.4176200032234192,
+     0.28979000449180603,
+     0.28979000449180603
+    ],
+    "min_clear_obs": [
+     0.016659999266266823,
+     0.06268999725580215,
+     0.15339000523090363,
+     0.11404000222682953,
+     0.04506000131368637,
+     0.15769000351428986,
+     0.1450600028038025,
+     0.1667799949645996
+    ]
+   },
+   "wall_s": 3.17
+  },
+  {
+   "episode": 34,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    143,
+    113,
+    158,
+    104,
+    107,
+    75,
+    132,
+    152
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     143,
+     113,
+     158,
+     104,
+     107,
+     75,
+     132,
+     152
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.1155799999833107,
+     0.18166999518871307,
+     0.16222000122070312,
+     0.18166999518871307,
+     0.16222000122070312,
+     0.15554000437259674,
+     0.1155799999833107,
+     0.17122000455856323
+    ],
+    "min_clear_obs": [
+     0.1690800040960312,
+     0.07932999730110168,
+     0.049970000982284546,
+     0.0036299999337643385,
+     0.08833000063896179,
+     0.10845000296831131,
+     0.37713000178337097,
+     0.09272000193595886
+    ]
+   },
+   "wall_s": 3.31
+  },
+  {
+   "episode": 35,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    143,
+    120,
+    89,
+    81,
+    172,
+    151,
+    72,
+    144
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     143,
+     120,
+     89,
+     81,
+     172,
+     151,
+     72,
+     144
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.21086999773979187,
+     0.21086999773979187,
+     0.1284099966287613,
+     0.5368300080299377,
+     0.1284099966287613,
+     0.22197000682353973,
+     0.3873699903488159,
+     0.4447300136089325
+    ],
+    "min_clear_obs": [
+     0.17177000641822815,
+     0.052889999002218246,
+     0.13617999851703644,
+     0.15906000137329102,
+     0.18337999284267426,
+     0.11681000143289566,
+     0.19070999324321747,
+     0.057999998331069946
+    ]
+   },
+   "wall_s": 3.35
+  },
+  {
+   "episode": 36,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    102,
+    162,
+    93,
+    104,
+    92,
+    130,
+    180,
+    135
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     102,
+     162,
+     93,
+     104,
+     92,
+     130,
+     180,
+     135
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3655799925327301,
+     0.20163999497890472,
+     0.29142001271247864,
+     0.15082000195980072,
+     0.26308000087738037,
+     0.13439999520778656,
+     0.13439999520778656,
+     0.20163999497890472
+    ],
+    "min_clear_obs": [
+     0.06970000267028809,
+     0.00471000000834465,
+     0.14002999663352966,
+     0.1686599999666214,
+     0.05342999845743179,
+     0.0670899972319603,
+     0.06651999801397324,
+     0.041030000895261765
+    ]
+   },
+   "wall_s": 2.95
+  },
+  {
+   "episode": 37,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    138,
+    127,
+    31,
+    117,
+    62,
+    101,
+    78,
+    75
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     138,
+     127,
+     31,
+     117,
+     62,
+     101,
+     78,
+     75
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.2028300017118454,
+     0.13745999336242676,
+     0.23968000710010529,
+     0.13745999336242676,
+     0.35370001196861267,
+     0.2028300017118454,
+     0.23968000710010529,
+     0.4100100100040436
+    ],
+    "min_clear_obs": [
+     0.07896000146865845,
+     0.17901000380516052,
+     0.2728100121021271,
+     0.043140001595020294,
+     0.4558899998664856,
+     0.17132000625133514,
+     0.1370600014925003,
+     0.06868000328540802
+    ]
+   },
+   "wall_s": 3.12
+  },
+  {
+   "episode": 38,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    42,
+    101,
+    83,
+    125,
+    85,
+    31,
+    65,
+    83
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     47,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     42,
+     101,
+     83,
+     125,
+     85,
+     31,
+     65,
+     83
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.21303999423980713,
+     0.32297998666763306,
+     0.21303999423980713,
+     0.2690599858760834,
+     0.2716900110244751,
+     0.41819000244140625,
+     0.2716900110244751,
+     0.35947999358177185
+    ],
+    "min_clear_obs": [
+     0.4179700016975403,
+     0.17365999519824982,
+     0.0630199983716011,
+     -0.0026400000788271427,
+     0.1216999962925911,
+     0.46074000000953674,
+     0.23773999512195587,
+     0.042819999158382416
+    ]
+   },
+   "wall_s": 3.22
+  },
+  {
+   "episode": 39,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    71,
+    121,
+    83,
+    32,
+    149,
+    30,
+    130,
+    68
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     71,
+     121,
+     83,
+     32,
+     149,
+     30,
+     130,
+     68
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.1991100013256073,
+     0.3582800030708313,
+     0.34718000888824463,
+     0.15080000460147858,
+     0.2292499989271164,
+     0.1991100013256073,
+     0.1566700041294098,
+     0.15080000460147858
+    ],
+    "min_clear_obs": [
+     0.33889999985694885,
+     0.2361299991607666,
+     0.0758500024676323,
+     0.21077999472618103,
+     0.18485000729560852,
+     0.23266999423503876,
+     0.09216000139713287,
+     0.08269999921321869
+    ]
+   },
+   "wall_s": 3.93
+  },
+  {
+   "episode": 40,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    155,
+    148,
+    209,
+    93,
+    86,
+    127,
+    122,
+    140
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     45,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     155,
+     148,
+     209,
+     93,
+     86,
+     127,
+     122,
+     140
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.09984999895095825,
+     0.1278800070285797,
+     0.09984999895095825,
+     0.3122499883174896,
+     0.18019999563694,
+     0.3022100031375885,
+     0.18019999563694,
+     0.40681999921798706
+    ],
+    "min_clear_obs": [
+     0.1822499930858612,
+     0.027130000293254852,
+     0.1423799991607666,
+     0.28143998980522156,
+     0.14045999944210052,
+     0.06578999757766724,
+     -0.06419999897480011,
+     0.21396000683307648
+    ]
+   },
+   "wall_s": 3.23
+  },
+  {
+   "episode": 41,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    100,
+    151,
+    149,
+    113,
+    125,
+    96,
+    101,
+    43
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     100,
+     151,
+     149,
+     113,
+     125,
+     96,
+     101,
+     43
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.10085000097751617,
+     0.3684000074863434,
+     0.3684000074863434,
+     0.10085000097751617,
+     0.27257999777793884,
+     0.5464500188827515,
+     0.685699999332428,
+     0.27257999777793884
+    ],
+    "min_clear_obs": [
+     0.07891999930143356,
+     0.057349998503923416,
+     0.029829999431967735,
+     0.15658000111579895,
+     0.20303000509738922,
+     0.41047000885009766,
+     0.5899699926376343,
+     0.2805500030517578
+    ]
+   },
+   "wall_s": 3.6
+  },
+  {
+   "episode": 42,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    145,
+    94,
+    68,
+    114,
+    155,
+    89,
+    112,
+    96
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     145,
+     94,
+     68,
+     114,
+     155,
+     89,
+     112,
+     96
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.16173000633716583,
+     0.36761999130249023,
+     0.2841300070285797,
+     0.33083000779151917,
+     0.16173000633716583,
+     0.36761999130249023,
+     0.39329999685287476,
+     0.5442699790000916
+    ],
+    "min_clear_obs": [
+     0.17036999762058258,
+     0.18297000229358673,
+     0.36355000734329224,
+     0.3061699867248535,
+     0.1607300043106079,
+     0.0885699987411499,
+     0.03152000159025192,
+     0.03905000165104866
+    ]
+   },
+   "wall_s": 2.89
+  },
+  {
+   "episode": 43,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    88,
+    87,
+    53,
+    91,
+    87,
+    126,
+    79,
+    139
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     22
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     88,
+     87,
+     53,
+     91,
+     87,
+     126,
+     79,
+     139
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.09841000288724899,
+     0.18070000410079956,
+     0.24755999445915222,
+     0.5428100228309631,
+     0.08925999701023102,
+     0.08925999701023102,
+     0.24755999445915222,
+     0.09841000288724899
+    ],
+    "min_clear_obs": [
+     0.19478000700473785,
+     0.03903000056743622,
+     0.2415200024843216,
+     0.08753000199794769,
+     0.005950000137090683,
+     0.035750001668930054,
+     0.11896999925374985,
+     -0.03516000136733055
+    ]
+   },
+   "wall_s": 2.94
+  },
+  {
+   "episode": 44,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    130,
+    110,
+    133,
+    168,
+    66,
+    48,
+    72,
+    156
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     110,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     130,
+     110,
+     133,
+     168,
+     66,
+     48,
+     72,
+     156
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.10523000359535217,
+     0.16906000673770905,
+     0.29666998982429504,
+     0.24601000547409058,
+     0.2633099853992462,
+     0.5474799871444702,
+     0.2633099853992462,
+     0.10523000359535217
+    ],
+    "min_clear_obs": [
+     0.10102000087499619,
+     0.02012999914586544,
+     0.05590000003576279,
+     -0.0013099999632686377,
+     0.1085600033402443,
+     0.19884000718593597,
+     0.19062000513076782,
+     0.04594999924302101
+    ]
+   },
+   "wall_s": 3.09
+  },
+  {
+   "episode": 45,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    63,
+    117,
+    69,
+    28,
+    42,
+    117,
+    57,
+    145
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     63,
+     117,
+     69,
+     28,
+     42,
+     117,
+     57,
+     145
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.10875999927520752,
+     0.2069700062274933,
+     0.10255999863147736,
+     0.7163699865341187,
+     0.1237500011920929,
+     0.29078999161720276,
+     0.10875999927520752,
+     0.10255999863147736
+    ],
+    "min_clear_obs": [
+     0.05555000156164169,
+     0.4407599866390228,
+     0.2385299950838089,
+     0.19862000644207,
+     0.3125700056552887,
+     0.17739999294281006,
+     0.1171099990606308,
+     0.15133999288082123
+    ]
+   },
+   "wall_s": 2.85
+  },
+  {
+   "episode": 46,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    90,
+    115,
+    62,
+    122,
+    89,
+    69,
+    48,
+    59
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     90,
+     115,
+     62,
+     122,
+     89,
+     69,
+     48,
+     59
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.3701600134372711,
+     0.39195001125335693,
+     0.4819900095462799,
+     0.39195001125335693,
+     0.15772999823093414,
+     0.15772999823093414,
+     0.5012800097465515,
+     0.9012200236320496
+    ],
+    "min_clear_obs": [
+     0.1948300004005432,
+     0.20344999432563782,
+     0.343860000371933,
+     0.12494000047445297,
+     0.2735300064086914,
+     0.17293000221252441,
+     0.21467000246047974,
+     0.322409987449646
+    ]
+   },
+   "wall_s": 2.7
+  },
+  {
+   "episode": 47,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    139,
+    27,
+    99,
+    105,
+    125,
+    141,
+    94,
+    108
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     139,
+     27,
+     99,
+     105,
+     125,
+     141,
+     94,
+     108
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.155349999666214,
+     0.22197000682353973,
+     0.3618899881839752,
+     0.44119998812675476,
+     0.31167998909950256,
+     0.44119998812675476,
+     0.155349999666214,
+     0.3618899881839752
+    ],
+    "min_clear_obs": [
+     0.23157000541687012,
+     0.3909200131893158,
+     0.03206000104546547,
+     0.10407999902963638,
+     0.18863999843597412,
+     0.04453999921679497,
+     0.20443999767303467,
+     0.24184000492095947
+    ]
+   },
+   "wall_s": 2.73
+  },
+  {
+   "episode": 48,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    129,
+    82,
+    26,
+    73,
+    100,
+    150,
+    42,
+    105
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     37,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     129,
+     82,
+     26,
+     73,
+     100,
+     150,
+     42,
+     105
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.2506999969482422,
+     0.35275998711586,
+     0.1504800021648407,
+     0.16946999728679657,
+     0.49474000930786133,
+     0.5528900027275085,
+     0.16946999728679657,
+     0.1504800021648407
+    ],
+    "min_clear_obs": [
+     0.30636999011039734,
+     0.42945000529289246,
+     0.3478200137615204,
+     0.12926000356674194,
+     -0.0017500000540167093,
+     0.19930000603199005,
+     0.044349998235702515,
+     0.25126999616622925
+    ]
+   },
+   "wall_s": 3.82
+  },
+  {
+   "episode": 49,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    186,
+    94,
+    137,
+    88,
+    109,
+    109,
+    28,
+    110
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     186,
+     94,
+     137,
+     88,
+     109,
+     109,
+     28,
+     110
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.1306000053882599,
+     0.08775000274181366,
+     0.13262000679969788,
+     0.8302599787712097,
+     0.13262000679969788,
+     0.1306000053882599,
+     0.3294999897480011,
+     0.08775000274181366
+    ],
+    "min_clear_obs": [
+     0.14663000404834747,
+     0.19294999539852142,
+     0.17212000489234924,
+     0.3246900141239166,
+     0.17031000554561615,
+     0.4631200134754181,
+     0.184129998087883,
+     0.33803001046180725
+    ]
+   },
+   "wall_s": 2.15
+  },
+  {
+   "episode": 50,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    33,
+    111,
+    135,
+    102,
+    83,
+    32,
+    131,
+    56
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     33,
+     111,
+     135,
+     102,
+     83,
+     32,
+     131,
+     56
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.41874000430107117,
+     0.3096500039100647,
+     0.2610900104045868,
+     0.2610900104045868,
+     0.2859500050544739,
+     0.2819199860095978,
+     0.2859500050544739,
+     0.30493998527526855
+    ],
+    "min_clear_obs": [
+     0.2567799985408783,
+     0.059950001537799835,
+     0.021150000393390656,
+     0.1797800064086914,
+     0.21535000205039978,
+     0.10571999847888947,
+     0.2513999938964844,
+     0.209089994430542
+    ]
+   },
+   "wall_s": 2.75
+  },
+  {
+   "episode": 51,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    20,
+    173,
+    104,
+    94,
+    82,
+    51,
+    138,
+    71
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     20,
+     173,
+     104,
+     94,
+     82,
+     51,
+     138,
+     71
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.14699000120162964,
+     0.11918999999761581,
+     0.402319997549057,
+     0.2365099936723709,
+     0.48778998851776123,
+     0.1617099940776825,
+     0.11918999999761581,
+     0.402319997549057
+    ],
+    "min_clear_obs": [
+     0.18035000562667847,
+     0.2397499978542328,
+     0.08295000344514847,
+     0.2371399998664856,
+     0.2530499994754791,
+     0.18615999817848206,
+     0.11072000116109848,
+     0.16003000736236572
+    ]
+   },
+   "wall_s": 3.02
+  },
+  {
+   "episode": 52,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    159,
+    109,
+    136,
+    93,
+    115,
+    113,
+    94,
+    149
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     159,
+     109,
+     136,
+     93,
+     115,
+     113,
+     94,
+     149
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.2070399969816208,
+     0.10138999670743942,
+     0.10138999670743942,
+     0.2070399969816208,
+     0.4880799949169159,
+     0.29541999101638794,
+     0.1820400059223175,
+     0.1820400059223175
+    ],
+    "min_clear_obs": [
+     0.1090800017118454,
+     0.12913000583648682,
+     0.055059999227523804,
+     0.08051999658346176,
+     0.044440001249313354,
+     0.18261000514030457,
+     0.21299999952316284,
+     0.08016999810934067
+    ]
+   },
+   "wall_s": 1.96
+  },
+  {
+   "episode": 53,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    115,
+    126,
+    78,
+    126,
+    74,
+    81,
+    69,
+    118
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     37,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     115,
+     126,
+     78,
+     126,
+     74,
+     81,
+     69,
+     118
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.12822000682353973,
+     0.16609999537467957,
+     0.2834100127220154,
+     0.0670199990272522,
+     0.4272899925708771,
+     0.0670199990272522,
+     0.16609999537467957,
+     0.12822000682353973
+    ],
+    "min_clear_obs": [
+     0.22620999813079834,
+     0.22479000687599182,
+     0.05694999918341637,
+     0.051819998770952225,
+     0.07429999858140945,
+     -0.014189999550580978,
+     0.27483999729156494,
+     0.26124998927116394
+    ]
+   },
+   "wall_s": 2.77
+  },
+  {
+   "episode": 54,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    86,
+    138,
+    156,
+    114,
+    70,
+    180,
+    27,
+    38
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     70,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     86,
+     138,
+     156,
+     114,
+     70,
+     180,
+     27,
+     38
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.14666999876499176,
+     0.18088999390602112,
+     0.11437000334262848,
+     0.17961999773979187,
+     0.17961999773979187,
+     0.11437000334262848,
+     0.14666999876499176,
+     0.2126699984073639
+    ],
+    "min_clear_obs": [
+     0.026680000126361847,
+     -0.010440000332891941,
+     0.02434000000357628,
+     0.25766000151634216,
+     0.287339985370636,
+     0.08951999992132187,
+     0.21830999851226807,
+     0.15425999462604523
+    ]
+   },
+   "wall_s": 2.93
+  },
+  {
+   "episode": 55,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    122,
+    95,
+    90,
+    95,
+    122,
+    85,
+    43,
+    136
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     122,
+     95,
+     90,
+     95,
+     122,
+     85,
+     43,
+     136
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.12780000269412994,
+     0.5831500291824341,
+     0.13925999402999878,
+     0.12780000269412994,
+     0.0695900022983551,
+     0.2603900134563446,
+     0.13925999402999878,
+     0.0695900022983551
+    ],
+    "min_clear_obs": [
+     0.16730999946594238,
+     0.06780000030994415,
+     0.07314000278711319,
+     0.22429999709129333,
+     0.09267999976873398,
+     0.10465999692678452,
+     0.2381799966096878,
+     0.05404999852180481
+    ]
+   },
+   "wall_s": 2.64
+  },
+  {
+   "episode": 56,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    60,
+    129,
+    60,
+    167,
+    98,
+    143,
+    113,
+    118
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     27,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     60,
+     129,
+     60,
+     167,
+     98,
+     143,
+     113,
+     118
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.382750004529953,
+     0.20318999886512756,
+     0.35141998529434204,
+     0.12309999763965607,
+     0.27213001251220703,
+     0.12309999763965607,
+     0.4438999891281128,
+     0.35141998529434204
+    ],
+    "min_clear_obs": [
+     0.2126300036907196,
+     0.009209999814629555,
+     0.4282200038433075,
+     0.03322000056505203,
+     -0.02394000068306923,
+     0.02782999910414219,
+     0.2687700092792511,
+     0.0744599997997284
+    ]
+   },
+   "wall_s": 1.79
+  },
+  {
+   "episode": 57,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    108,
+    118,
+    146,
+    52,
+    79,
+    41,
+    86,
+    19
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     108,
+     118,
+     146,
+     52,
+     79,
+     41,
+     86,
+     19
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.19075000286102295,
+     0.328249990940094,
+     0.5732799768447876,
+     0.3327600061893463,
+     0.6013200283050537,
+     0.15588000416755676,
+     0.15588000416755676,
+     0.19075000286102295
+    ],
+    "min_clear_obs": [
+     0.0972599983215332,
+     0.16960999369621277,
+     0.21464000642299652,
+     0.15042999386787415,
+     0.1542699933052063,
+     0.24981999397277832,
+     0.17337000370025635,
+     0.20104999840259552
+    ]
+   },
+   "wall_s": 2.66
+  },
+  {
+   "episode": 58,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 1,
+   "collided": 1,
+   "finished": 8,
+   "reached_safely": 7,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    22,
+    151,
+    45,
+    121,
+    111,
+    70,
+    155,
+    121
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     27,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     22,
+     151,
+     45,
+     121,
+     111,
+     70,
+     155,
+     121
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.1789499968290329,
+     0.1298699975013733,
+     0.11501000076532364,
+     0.1789499968290329,
+     0.16425999999046326,
+     0.28139999508857727,
+     0.11501000076532364,
+     0.3541199862957001
+    ],
+    "min_clear_obs": [
+     0.42344000935554504,
+     0.09745000302791595,
+     0.07425999641418457,
+     0.11249999701976776,
+     0.2272299975156784,
+     -0.02897999994456768,
+     0.1192300021648407,
+     0.06759999692440033
+    ]
+   },
+   "wall_s": 2.84
+  },
+  {
+   "episode": 59,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    52,
+    99,
+    91,
+    80,
+    125,
+    136,
+    136,
+    55
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     52,
+     99,
+     91,
+     80,
+     125,
+     136,
+     136,
+     55
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.1273999959230423,
+     0.3104200065135956,
+     0.19083000719547272,
+     0.30094999074935913,
+     0.26137998700141907,
+     0.1273999959230423,
+     0.4061500132083893,
+     0.3104200065135956
+    ],
+    "min_clear_obs": [
+     0.43904998898506165,
+     0.10701999813318253,
+     0.14406000077724457,
+     0.13155999779701233,
+     0.14213000237941742,
+     0.20816999673843384,
+     0.19099000096321106,
+     0.10774999856948853
+    ]
+   },
+   "wall_s": 1.91
+  },
+  {
+   "episode": 60,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    69,
+    66,
+    86,
+    151,
+    93,
+    133,
+    133,
+    57
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     69,
+     66,
+     86,
+     151,
+     93,
+     133,
+     133,
+     57
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.12451999634504318,
+     0.2031800001859665,
+     0.671459972858429,
+     0.13022999465465546,
+     0.1700800061225891,
+     0.12451999634504318,
+     0.35457998514175415,
+     0.1700800061225891
+    ],
+    "min_clear_obs": [
+     0.4185299873352051,
+     0.11435999721288681,
+     0.07759000360965729,
+     0.13773000240325928,
+     0.40242999792099,
+     0.3309899866580963,
+     0.04874999821186066,
+     0.36395999789237976
+    ]
+   },
+   "wall_s": 2.43
+  },
+  {
+   "episode": 61,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    104,
+    117,
+    161,
+    104,
+    92,
+    111,
+    145,
+    27
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     104,
+     117,
+     161,
+     104,
+     92,
+     111,
+     145,
+     27
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.23583999276161194,
+     0.144679993391037,
+     0.1823900043964386,
+     0.1374800056219101,
+     0.6111900210380554,
+     0.27094000577926636,
+     0.23583999276161194,
+     0.1374800056219101
+    ],
+    "min_clear_obs": [
+     0.13966000080108643,
+     0.27821001410484314,
+     0.12925000488758087,
+     0.09664999693632126,
+     0.19213999807834625,
+     0.08292999863624573,
+     0.005539999809116125,
+     0.18355000019073486
+    ]
+   },
+   "wall_s": 2.42
+  },
+  {
+   "episode": 62,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    87,
+    59,
+    71,
+    53,
+    134,
+    93,
+    98,
+    71
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     87,
+     59,
+     71,
+     53,
+     134,
+     93,
+     98,
+     71
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.21024000644683838,
+     0.36004000902175903,
+     0.16046999394893646,
+     0.21024000644683838,
+     0.27946001291275024,
+     0.16046999394893646,
+     0.21336999535560608,
+     0.6187499761581421
+    ],
+    "min_clear_obs": [
+     0.04337000101804733,
+     0.24886000156402588,
+     0.14733000099658966,
+     0.3265799880027771,
+     0.15309999883174896,
+     0.158160001039505,
+     0.22989000380039215,
+     0.15680000185966492
+    ]
+   },
+   "wall_s": 1.57
+  },
+  {
+   "episode": 63,
+   "agents": 8,
+   "collided_agent": 0,
+   "collided_obs": 0,
+   "collided": 0,
+   "finished": 8,
+   "reached_safely": 8,
+   "timed_out": 0,
+   "time_to_goal_steps": [
+    114,
+    69,
+    23,
+    113,
+    126,
+    88,
+    154,
+    160
+   ],
+   "per_drone": {
+    "collided_agent": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "collided_obs": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "first_collision": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "finished": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "first_reach": [
+     114,
+     69,
+     23,
+     113,
+     126,
+     88,
+     154,
+     160
+    ],
+    "timed_out": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "min_clear_agent": [
+     0.10347999632358551,
+     0.7405499815940857,
+     0.18669000267982483,
+     0.10347999632358551,
+     0.10812000185251236,
+     0.33522000908851624,
+     0.12902000546455383,
+     0.12902000546455383
+    ],
+    "min_clear_obs": [
+     0.14845000207424164,
+     0.41686999797821045,
+     0.20959000289440155,
+     0.05006999894976616,
+     0.33851999044418335,
+     0.24796999990940094,
+     0.09888999909162521,
+     0.10967999696731567
+    ]
+   },
+   "wall_s": 2.04
+  }
+ ]
+}

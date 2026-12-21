@@ -1,0 +1,117 @@
+{
+  "created": "2026-12-09T08:59:34",
+  "generator": "gcbfplus LinearDrone reset (baselines/gcbfplus/gcbf_sets.py)",
+  "key_convention": "keys = jr.split(PRNGKey(key), 1000)[:epi]; key_x0 = jr.split(keys[e])[0]; env.reset(key_x0); 'seeds' = episode index e",
+  "drone_radius": 0.05,
+  "dt": 0.03,
+  "sets": {
+    "G2": {
+      "file": "data/gcbf_sets/G2.npz",
+      "episodes": 128,
+      "num_agents": 8,
+      "num_obs": 8,
+      "area_size": 2.0,
+      "max_step": 256,
+      "prng_key": 5101,
+      "obs_radius_range": [
+        0.075,
+        0.15
+      ],
+      "obs_radius_observed": [
+        0.07513178139925003,
+        0.14994202554225922
+      ],
+      "source": "gcbfplus LinearDrone n=8 obs=8 L=2.0000 seed=5101 obs_len_range=[0.15, 0.3] max_step=256"
+    },
+    "Gsmall": {
+      "file": "data/gcbf_sets/Gsmall.npz",
+      "episodes": 64,
+      "num_agents": 8,
+      "num_obs": 32,
+      "area_size": 2.0,
+      "max_step": 256,
+      "prng_key": 5102,
+      "obs_radius_range": [
+        0.01,
+        0.04
+      ],
+      "obs_radius_observed": [
+        0.010011941194534302,
+        0.03999418765306473
+      ],
+      "source": "gcbfplus LinearDrone n=8 obs=32 L=2.0000 seed=5102 obs_len_range=[0.02, 0.08] max_step=256"
+    },
+    "Gdense": {
+      "file": "data/gcbf_sets/Gdense.npz",
+      "episodes": 32,
+      "num_agents": 32,
+      "num_obs": 8,
+      "area_size": 2.0,
+      "max_step": 256,
+      "prng_key": 5103,
+      "obs_radius_range": [
+        0.075,
+        0.15
+      ],
+      "obs_radius_observed": [
+        0.07511848211288452,
+        0.1499284952878952
+      ],
+      "source": "gcbfplus LinearDrone n=32 obs=8 L=2.0000 seed=5103 obs_len_range=[0.15, 0.3] max_step=256"
+    },
+    "Gscale16": {
+      "file": "data/gcbf_sets/Gscale16.npz",
+      "episodes": 20,
+      "num_agents": 16,
+      "num_obs": 16,
+      "area_size": 2.5198420997897464,
+      "max_step": 323,
+      "prng_key": 5116,
+      "obs_radius_range": [
+        0.075,
+        0.15
+      ],
+      "obs_radius_observed": [
+        0.07528658956289291,
+        0.14949406683444977
+      ],
+      "source": "gcbfplus LinearDrone n=16 obs=16 L=2.5198 seed=5116 obs_len_range=[0.15, 0.3] max_step=323"
+    },
+    "Gscale32": {
+      "file": "data/gcbf_sets/Gscale32.npz",
+      "episodes": 20,
+      "num_agents": 32,
+      "num_obs": 32,
+      "area_size": 3.1748021039363987,
+      "max_step": 406,
+      "prng_key": 5132,
+      "obs_radius_range": [
+        0.075,
+        0.15
+      ],
+      "obs_radius_observed": [
+        0.07502668350934982,
+        0.14982518553733826
+      ],
+      "source": "gcbfplus LinearDrone n=32 obs=32 L=3.1748 seed=5132 obs_len_range=[0.15, 0.3] max_step=406"
+    },
+    "Gscale64": {
+      "file": "data/gcbf_sets/Gscale64.npz",
+      "episodes": 20,
+      "num_agents": 64,
+      "num_obs": 64,
+      "area_size": 4.0,
+      "max_step": 512,
+      "prng_key": 5164,
+      "obs_radius_range": [
+        0.075,
+        0.15
+      ],
+      "obs_radius_observed": [
+        0.07503041625022888,
+        0.14997906982898712
+      ],
+      "source": "gcbfplus LinearDrone n=64 obs=64 L=4.0000 seed=5164 obs_len_range=[0.15, 0.3] max_step=512"
+    }
+  }
+}
